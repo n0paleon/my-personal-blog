@@ -9,11 +9,11 @@ ShowToc: true
 TocOpen: false
 series: []
 
-# cover:
-#     image: "<image path/url>"
-#     alt: "<alt text>"
-#     caption: "<text>"
-#     relative: true
+cover:
+    image: "cover.png"
+    alt: "Tahapan siklus pengembangan perangkat lunak mengelilingi satu siklus"
+    caption: ""
+    relative: true
 ---
 
 ## Pendahuluan

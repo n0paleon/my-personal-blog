@@ -9,11 +9,11 @@ ShowToc: true
 TocOpen: false
 series: []
 
-# cover:
-#     image: "<image path/url>"
-#     alt: "<alt text>"
-#     caption: "<text>"
-#     relative: true
+cover:
+    image: "cover.png"
+    alt: "Konsep dasar pemrograman mengelilingi sepasang kurung kurawal"
+    caption: ""
+    relative: true
 ---
 
 ## Pendahuluan
